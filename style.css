@@ -1,0 +1,99 @@
+@font-face { font-family: Sign; src: url(assets/sign.woff2) format("woff2"); font-display: swap; }
+@font-face { font-family: Text; src: url(assets/text-400.woff2) format("woff2"); font-display: swap; }
+@font-face { font-family: Text; src: url(assets/text-700.woff2) format("woff2"); font-weight: 700; font-display: swap; }
+
+/* Colours: day first, then night. */
+:root {
+  --sky: #cdeaf4; --far: #a9cfd6; --near: #86b89a; --road: #55617a;
+  --page: #ffffff; --ink: #1c2340; --soft: #465070; --line: #77819c;
+  --button: #27408f; --on-button: #ffffff; --link: #27408f;
+  --lamp: #6f8fa6; --inside: #eef4f7; --sun: #ffc93d;
+}
+[data-time="night"] {
+  --sky: #1b2652; --far: #2a3a6e; --near: #22405a; --road: #0f1733;
+  --page: #151c3b; --ink: #f3f2fb; --soft: #cdd2e8; --line: #8f9ac2;
+  --button: #ffd766; --on-button: #1c2340; --link: #ffd766;
+  --lamp: #ffd766; --inside: #ffe9ad; --sun: #f3f2fb;
+}
+
+* { box-sizing: border-box; }
+html { font-size: 112.5%; scroll-behavior: smooth; -webkit-text-size-adjust: 100%; }
+html.big { font-size: 140%; }
+body { margin: 0; background: var(--page); color: var(--ink); font: 1rem/1.6 Text, sans-serif; }
+h1, h2, .name, .sign { font-family: Sign, Text, sans-serif; font-weight: 400; line-height: 1.12; }
+h1 { font-size: clamp(2.2rem, 5.6vw, 4rem); margin: 0 0 1rem; text-wrap: balance; }
+h2 { font-size: clamp(1.7rem, 4vw, 2.7rem); margin: 0; text-wrap: balance; }
+p { margin: 0 0 1rem; max-width: 60ch; }
+a { color: var(--link); }
+:focus-visible { outline: 4px solid var(--ink); outline-offset: 3px; }
+.lead { font-size: 1.22rem; line-height: 1.5; }
+.hide { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); }
+.skip { position: absolute; left: 1rem; top: -5rem; z-index: 9; background: var(--button); color: var(--on-button); padding: .8rem 1.2rem; }
+.skip:focus { top: 1rem; }
+.go, form button { display: inline-block; background: var(--button); color: var(--on-button); font: 700 1.05rem/1.3 Text, sans-serif; text-decoration: none; padding: .95rem 1.4rem; border: 0; border-radius: 6px; cursor: pointer; }
+.go:hover, form button:hover { text-decoration: underline; text-underline-offset: 4px; }
+
+/* The street */
+.street { background: var(--sky); overflow: hidden; }
+.bar, .intro { max-width: 1180px; margin: auto; padding-inline: clamp(1rem, 4vw, 2rem); }
+.bar { display: flex; flex-wrap: wrap; gap: .8rem 2rem; align-items: center; justify-content: space-between; padding-block: 1rem; }
+.name { color: var(--ink); text-decoration: none; font-size: 1.1rem; }
+.tools { display: flex; flex-wrap: wrap; gap: .5rem; }
+.tools[hidden] { display: none; }
+.tools button { font: 700 .9rem/1.2 Text, sans-serif; min-height: 44px; padding: 0 .9rem; color: var(--ink); background: transparent; border: 2px solid var(--ink); border-radius: 6px; cursor: pointer; }
+.tools button[aria-pressed="true"] { background: var(--ink); color: var(--sky); }
+.intro { position: relative; z-index: 1; padding-top: clamp(1rem, 3vw, 2rem); }
+.intro p { font-size: 1.22rem; line-height: 1.5; max-width: 46ch; margin-bottom: 1.5rem; }
+.scene { position: relative; padding-top: clamp(4.5rem, 8vw, 6.5rem); border-bottom: 18px solid var(--road); }
+.hills { position: absolute; inset: auto 0 0; width: 100%; height: 112%; }
+.far { fill: var(--far); } .near { fill: var(--near); }
+.sun { position: absolute; right: 8%; top: clamp(-9rem, -10vw, 0rem); width: clamp(64px, 10vw, 128px); aspect-ratio: 1; border-radius: 50%; background: var(--sun); }
+[data-time="night"] .sun { box-shadow: inset -22px -8px 0 0 #c5cbe6; }
+.row { position: relative; list-style: none; display: grid; grid-template-columns: repeat(5, 1fr); max-width: 1180px; margin: auto; padding: 0 clamp(.5rem, 4vw, 2rem); }
+.row li { margin-inline: -.5px; }
+.row a { position: relative; display: block; container-type: inline-size; color: inherit; text-decoration: none; }
+.row a:focus-visible { outline-offset: -6px; z-index: 2; }
+.shop { display: block; width: 100%; }
+.lamp { fill: var(--lamp); } .inside { fill: var(--inside); }
+.sign { position: absolute; left: 2%; right: 2%; top: 38.4%; height: 14%; display: grid; place-items: center; text-align: center; font-size: 10.4cqw; line-height: 1.02; }
+.row .state { display: none; }
+.shutter { transition: transform .35s ease-out; transform-origin: 0 203px; }
+.row a:hover .shutter, .row a:focus-visible .shutter { transform: scaleY(.45); }
+
+/* Each shop up close */
+.unit h2 { background: var(--sign); color: var(--on); padding: 1.1rem max(clamp(1rem, 4vw, 2rem), calc((100vw - 1180px) / 2 + 2rem)); }
+.inner { max-width: 1180px; margin: auto; padding: clamp(1.8rem, 5vw, 3.6rem) clamp(1rem, 4vw, 2rem); display: grid; gap: 2rem; }
+.words .state { display: inline-block; font-weight: 700; margin-bottom: .8rem; padding-bottom: .1rem; border-bottom: 5px solid; }
+.state.open { border-color: #2f9e62; } .state.soon, .state.test { border-color: #e0902a; }
+.words .go { margin-top: .5rem; }
+.show { background: var(--wall); border-radius: 6px; min-height: 230px; display: grid; place-items: center; overflow: hidden; }
+.show svg { width: min(82%, 300px); }
+.phone { width: 62%; max-width: 270px; height: auto; border: 7px solid #1c2340; border-bottom: 0; border-radius: 22px 22px 0 0; margin-top: 2rem; align-self: end; display: block; aspect-ratio: 540 / 760; object-fit: cover; object-position: top; }
+
+.about, .contact { max-width: 1180px; margin: auto; padding: clamp(2.5rem, 7vw, 5rem) clamp(1rem, 4vw, 2rem); display: grid; gap: 1.5rem 3rem; }
+.contact { border-top: 2px solid var(--line); }
+.contact h2 { margin-bottom: 1rem; }
+form { display: grid; gap: .4rem; }
+label { font-weight: 700; margin-top: .7rem; }
+label:first-child { margin-top: 0; }
+input, select, textarea { font: 1.05rem/1.5 Text, sans-serif; width: 100%; min-height: 52px; padding: .7rem .9rem; color: var(--ink); background: var(--page); border: 2px solid var(--line); border-radius: 6px; }
+form button { justify-self: start; margin-top: 1rem; }
+#note { color: var(--soft); margin: .5rem 0 0; } #done { font-weight: 700; margin: 0; }
+footer { background: var(--road); color: #fff; display: flex; flex-wrap: wrap; gap: 1rem 4rem; padding: 2rem max(clamp(1rem, 4vw, 2rem), calc((100vw - 1180px) / 2 + 2rem)); }
+footer p { margin: 0; }
+
+/* On phones the street slides sideways, with the next shop peeking in. */
+@media (max-width: 799px) {
+  .row { grid-template-columns: repeat(5, min(40vw, 190px)); overflow-x: auto; scroll-snap-type: x proximity; scroll-padding-left: 1rem; padding-inline: 1rem; }
+  .row li { scroll-snap-align: start; }
+  .hills { height: 108%; }
+  .sun { top: .4rem; }
+}
+@media (min-width: 800px) {
+  .inner { grid-template-columns: 1.25fr 1fr; align-items: stretch; }
+  .about, .contact { grid-template-columns: 1fr 1.25fr; }
+}
+@media (prefers-reduced-motion: reduce) {
+  html { scroll-behavior: auto; }
+  .shutter { transition: none; }
+}
