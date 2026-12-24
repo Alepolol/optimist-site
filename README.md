@@ -8,6 +8,7 @@ Source of www.optimistcreative.studio.
 | Change colours or layout | `style.css` |
 | Change how buttons or the form work | `site.js` |
 | Change pictures | `assets/` |
+| Change the Duo Home privacy policy | `duo-home-privacy.html` (English and BM, keep both the same) |
 
 A shop whose shutter is half down is not open yet. To open one, remove its `<g class="shutter">` in `index.html` and change its status text to Open / Buka.
 
