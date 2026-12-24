@@ -57,6 +57,78 @@ const TEXT = {
     "Ask about OptiRender",
     "Tanya tentang OptiRender"
   ],
+  "n_making": [
+    "In the making",
+    "Sedang dibina"
+  ],
+  "making_a": [
+    "The games and apps I'm building right now. All of them are for Android, and none are on Google Play yet.",
+    "Permainan dan aplikasi yang sedang saya bina. Semuanya untuk Android, dan belum ada di Google Play."
+  ],
+  "making_g": [
+    "Games",
+    "Permainan"
+  ],
+  "making_p": [
+    "Apps",
+    "Aplikasi"
+  ],
+  "making_l": [
+    "Ask about one of these",
+    "Tanya tentang salah satu"
+  ],
+  "see_making": [
+    "See what I'm building",
+    "Lihat apa yang sedang saya bina"
+  ],
+  "m_taiko": [
+    "A congkak adventure. Learn from Opah in the kampung, then take on the gangsters of Ipoh, 1994, one match at a time.",
+    "Pengembaraan congkak. Belajar daripada Opah di kampung, kemudian cabar samseng Ipoh tahun 1994, satu demi satu perlawanan."
+  ],
+  "m_taukeh": [
+    "A school game for ages 4 to 9. Children learn prices, profit and change by selling kuih at recess.",
+    "Permainan sekolah untuk umur 4 hingga 9 tahun. Anak-anak belajar harga, untung dan baki wang dengan menjual kuih pada waktu rehat."
+  ],
+  "m_hentak": [
+    "Fast falling-block battles with kuih pieces. Two minutes a match, with weapons that ruin your rival's stack.",
+    "Lawan susun blok kuih yang pantas. Dua minut setiap perlawanan, dengan senjata untuk merosakkan susunan lawan."
+  ],
+  "m_tree": [
+    "Run a tree cutting crew with Maya the cat. Give a quote, climb or call the crane, and try not to hit the house.",
+    "Urus pasukan potong pokok bersama Maya si kucing. Beri sebut harga, panjat atau panggil kren, dan jangan sampai terkena rumah."
+  ],
+  "m_lawn": [
+    "Look, quote, cut and blow the yard clean before the rain comes.",
+    "Tengok, beri harga, potong dan bersihkan laman sebelum hujan turun."
+  ],
+  "m_phone": [
+    "Learn to repair phones in the right order, while you run the shop: parts, rent, marketing and reviews.",
+    "Belajar membaiki telefon mengikut urutan yang betul sambil mengurus kedai: alat ganti, sewa, pemasaran dan ulasan pelanggan."
+  ],
+  "m_teluk": [
+    "Sit on the sand and watch the sea. No score and no tasks.",
+    "Duduk di atas pasir dan pandang laut. Tiada markah, tiada tugasan."
+  ],
+  "m_spit": [
+    "Daily freestyle rap practice. One beat, 60 seconds, go.",
+    "Latihan rap freestyle setiap hari. Satu beat, 60 saat, mula."
+  ],
+  "m_humanize": [
+    "Put your own voice on a beat, no earphones needed. The app lines it up and mixes it on your phone.",
+    "Letakkan suara anda sendiri pada beat, tanpa fon telinga. Aplikasi ini menyelaraskan dan mengadunnya dalam telefon anda."
+  ],
+  "m_repent": [
+    "See your solat year by year, and find the way back. Works offline, with no account.",
+    "Lihat solat anda dari tahun ke tahun, dan cari jalan untuk kembali. Berfungsi tanpa internet dan tanpa akaun."
+  ],
+  "m_dull": [
+    "Get good at boring. One habit, 100 days.",
+    "Jadi hebat dalam perkara yang membosankan. Satu tabiat, 100 hari."
+  ],
+  "m_duo": [
+    "For parents raising children in two homes. A shared calendar, child support records and the kids' details in one place.",
+    "Untuk ibu bapa yang membesarkan anak di dua rumah. Kalendar bersama, rekod nafkah dan maklumat anak di satu tempat."
+  ],
   "apps_a": [
     "Have an idea, or a job your team still does by hand? I build Android and Windows apps around how you actually work, and explain everything in plain language.",
     "Ada idea, atau kerja yang pasukan anda masih buat secara manual? Saya membina aplikasi Android dan Windows mengikut cara anda bekerja, dan menerangkan semuanya dalam bahasa mudah."

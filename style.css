@@ -70,6 +70,18 @@ a { color: var(--link); }
 .show svg { width: min(82%, 300px); }
 .phone { width: 62%; max-width: 270px; height: auto; border: 7px solid #1c2340; border-bottom: 0; border-radius: 22px 22px 0 0; margin-top: 2rem; align-self: end; display: block; aspect-ratio: 540 / 760; object-fit: cover; object-position: top; }
 
+/* Games and apps still being built */
+.more { display: inline-block; font-weight: 700; padding: .95rem 0; }
+.intro .go { margin-right: 1.4rem; }
+.street .more { color: var(--ink); text-underline-offset: 4px; }
+.bench { max-width: 1180px; margin: auto; padding: clamp(1.8rem, 5vw, 3.6rem) clamp(1rem, 4vw, 2rem); }
+.bench h3 { font: 400 1.5rem/1.2 Sign, Text, sans-serif; margin: 2rem 0 1.2rem; }
+.builds { list-style: none; margin: 0 0 2rem; padding: 0; display: grid; gap: 1.6rem 3rem; grid-template-columns: repeat(auto-fit, minmax(min(100%, 24rem), 1fr)); }
+.builds li { display: flex; gap: 1.1rem; align-items: flex-start; }
+.builds img { flex: none; width: 88px; height: 88px; border-radius: 20px; }
+.builds h4 { font-size: 1.15rem; line-height: 1.3; margin: 0 0 .2rem; }
+.builds p { margin: 0; }
+
 .about, .contact { max-width: 1180px; margin: auto; padding: clamp(2.5rem, 7vw, 5rem) clamp(1rem, 4vw, 2rem); display: grid; gap: 1.5rem 3rem; }
 .contact { border-top: 2px solid var(--line); }
 .contact h2 { margin-bottom: 1rem; }

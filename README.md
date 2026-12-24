@@ -11,6 +11,8 @@ Source of www.optimistcreative.studio.
 
 A shop whose shutter is half down is not open yet. To open one, remove its `<g class="shutter">` in `index.html` and change its status text to Open / Buka.
 
+To add a game or app to "In the making", copy one `<li>` in `index.html`, put its icon in `assets/apps/` (224 px square), and add its words to `text.js`. When one launches, change its text and link it to Google Play.
+
 The contact form opens the visitor's own email app, addressed to alif@optimistcreative.studio. Nothing is stored.
 
 This repo is public. Never put passwords, keys or client files here.
