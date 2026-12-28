@@ -27,7 +27,8 @@ nav b{font-size:24px;font-weight:800;margin-right:auto}nav a{display:inline-flex
 .moon{position:absolute;right:7vw;top:26px;width:clamp(54px,9vw,112px);aspect-ratio:1;border-radius:50%;background:radial-gradient(circle at 36% 34%,#fffdf0,#f2dfb4 72%)}
 .sky{display:flex;align-items:flex-end;gap:clamp(4px,1vw,14px);height:clamp(190px,30vw,340px);margin-top:36px}
 .sky i{flex:1;border-radius:10px 10px 0 0;background:linear-gradient(#5d7f9d,#3f5b75)}.sky i.h{background:linear-gradient(#ffb873,#ff9f45)}
-@media(max-width:560px){nav{gap:0 13px}nav a{font-size:15px}nav b{font-size:21px}.moon{top:auto;bottom:170px;right:24px}}
+@media(max-width:560px){nav{gap:0 13px}nav a{font-size:15px}nav b{font-size:21px}}
+@media(max-width:1080px){.moon{top:auto;bottom:calc(clamp(190px,30vw,340px)*.74);right:max(5vw,20px);width:clamp(48px,8vw,76px)}}
 </style>
 <nav aria-label="Main"><b>Rilek</b><a href="#try">Try it</a><a href="#story">Story</a><a href="#status">Progress</a><a href="#talk">Contact</a></nav>
 <header class="hero"><div class="moon" aria-hidden="true"></div><div class="in">
