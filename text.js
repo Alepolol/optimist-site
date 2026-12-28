@@ -109,6 +109,14 @@ const TEXT = {
     "Sit on the sand and watch the sea. No score and no tasks.",
     "Duduk di atas pasir dan pandang laut. Tiada markah, tiada tugasan."
   ],
+  "m_rilek": [
+    "An early warning for people with bipolar disorder. It will notice when your sleep changes, and tell you and one person you trust.",
+    "Amaran awal untuk mereka yang hidup dengan kecelaruan bipolar. Aplikasi ini akan mengesan perubahan tidur anda, lalu memberitahu anda dan seorang yang anda percayai."
+  ],
+  "m_rilek_l": [
+    "See the Rilek page",
+    "Lihat halaman Rilek (bahasa Inggeris)"
+  ],
   "m_spit": [
     "Daily freestyle rap practice. One beat, 60 seconds, go.",
     "Latihan rap freestyle setiap hari. Satu beat, 60 saat, mula."
