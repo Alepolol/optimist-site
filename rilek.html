@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Rilek: an early warning for bipolar disorder</title>
+<meta name="description" content="Rilek is a planned app that notices when your sleep pattern shifts and tells you and one person you trust.">
+<link rel="canonical" href="https://www.optimistcreative.studio/rilek">
+<meta property="og:title" content="When your sleep changes, someone should know.">
+<meta property="og:description" content="Rilek is a planned early-warning app for people with bipolar disorder.">
+<meta property="og:url" content="https://www.optimistcreative.studio/rilek">
+<link rel="icon" href="assets/icon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400..800&display=swap">
+<style>
+:root{color-scheme:light;--night:#14283b;--deep:#0e1d2c;--cream:#f7f3ea;--card:#fffdf7;--bar:#4a6883;--hot:#ff9f45;--rust:#a3490a;--soft:#46586a;--mist:#c6d0d9}
+*{box-sizing:border-box;min-width:0}html{scroll-behavior:smooth}
+body{margin:0;background:var(--night);color:var(--night);font:17px/1.6 'DM Sans',Arial,sans-serif;overflow-x:clip}
+h1,h2,h3{margin:0;line-height:1.1;letter-spacing:-.02em;text-wrap:balance}h2{font-size:clamp(30px,5vw,46px);font-weight:800}h3{font-size:21px}p{margin:0}
+.band{padding:clamp(48px,7vw,96px) max(5vw,20px)}.in{max-width:1120px;margin:auto}.lt{background:var(--cream)}.dk{background:var(--night);color:var(--cream)}
+a{color:inherit}.btn{display:inline-flex;align-items:center;min-height:48px;padding:0 24px;border-radius:99px;background:var(--hot);color:var(--deep);font-weight:700;text-decoration:none}
+:focus-visible{outline:3px solid var(--hot);outline-offset:3px}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}html{scroll-behavior:auto}}
+</style></head><body>
+
+<style>
+nav{display:flex;flex-wrap:wrap;gap:6px 24px;align-items:center;padding:14px max(5vw,20px);background:var(--night);color:var(--cream)}
+nav b{font-size:24px;font-weight:800;margin-right:auto}nav a{display:inline-flex;align-items:center;min-height:44px;text-decoration:none;color:var(--mist)}nav a:hover{color:var(--cream)}
+.hero{position:relative;background:linear-gradient(#14283b,#1d3a55);color:var(--cream);overflow:hidden;padding:clamp(28px,5vw,64px) max(5vw,20px) 0}
+.hero h1{font-size:clamp(36px,6.6vw,68px);font-weight:800;max-width:14em}.hero p{font-size:19px;color:var(--mist);max-width:36em;margin:20px 0 26px}
+.moon{position:absolute;right:7vw;top:26px;width:clamp(54px,9vw,112px);aspect-ratio:1;border-radius:50%;background:radial-gradient(circle at 36% 34%,#fffdf0,#f2dfb4 72%)}
+.sky{display:flex;align-items:flex-end;gap:clamp(4px,1vw,14px);height:clamp(190px,30vw,340px);margin-top:36px}
+.sky i{flex:1;border-radius:10px 10px 0 0;background:linear-gradient(#5d7f9d,#3f5b75)}.sky i.h{background:linear-gradient(#ffb873,#ff9f45)}
+@media(max-width:560px){nav{gap:0 13px}nav a{font-size:15px}nav b{font-size:21px}.moon{top:auto;bottom:170px;right:24px}}
+</style>
+<nav aria-label="Main"><b>Rilek</b><a href="#try">Try it</a><a href="#story">Story</a><a href="#status">Progress</a><a href="#talk">Contact</a></nav>
+<header class="hero"><div class="moon" aria-hidden="true"></div><div class="in">
+<h1>When your sleep changes, someone should know.</h1>
+<p>Rilek is an early-warning app for people with bipolar disorder. It will learn your normal sleep and speak up when the pattern shifts. To you, and to one person you trust.</p>
+<a class="btn" href="#try">See how it works</a>
+<div class="sky" role="img" aria-label="Fourteen nights of sleep shown as bars. The last four are much shorter."><i style="height:88%"></i><i style="height:96%"></i><i style="height:84%"></i><i style="height:92%"></i><i style="height:98%"></i><i style="height:86%"></i><i style="height:94%"></i><i style="height:89%"></i><i style="height:97%"></i><i style="height:91%"></i><i class="h" style="height:66%"></i><i class="h" style="height:50%"></i><i class="h" style="height:36%"></i><i class="h" style="height:24%"></i></div>
+</div></header>
+
+<style>
+.try{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(28px,5vw,72px);align-items:center;margin-top:36px}
+.try label{display:grid;grid-template-columns:6.5em minmax(0,1fr) 4.6em;gap:14px;align-items:center;min-height:52px;font-weight:600}.try output{text-align:right;font-variant-numeric:tabular-nums}
+input[type=range]{width:100%;height:44px;accent-color:var(--rust);margin:0}
+.phone{background:var(--night);color:var(--cream);border-radius:34px;padding:26px 22px 30px;max-width:380px;width:100%;margin:auto;box-shadow:0 18px 0 -8px #d9d2c1}
+.mini{display:flex;align-items:flex-end;gap:5px;height:130px;margin:16px 0 20px}.mini i{flex:1;background:var(--bar);border-radius:5px 5px 0 0;transition:height .2s}.mini i.h{background:var(--hot)}
+.msg{background:var(--cream);color:var(--night);border-radius:18px;padding:18px;min-height:138px}.msg b{display:block;font-size:20px;line-height:1.2;margin-bottom:6px}.note{font-size:14px;color:var(--soft);margin-top:18px}
+@media(max-width:760px){.try{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section class="band lt" id="try"><div class="in">
+<h2>Shorten a few nights</h2><p style="max-width:40em;margin-top:14px">This person usually sleeps about seven and a half hours. Change their last four nights and watch what Rilek would say.</p>
+<div class="try"><div>
+<label for="n0">4 nights ago<input type="range" id="n0" min="2" max="9" step="0.5" value="5.5"><output for="n0"></output></label>
+<label for="n1">3 nights ago<input type="range" id="n1" min="2" max="9" step="0.5" value="4.5"><output for="n1"></output></label>
+<label for="n2">2 nights ago<input type="range" id="n2" min="2" max="9" step="0.5" value="4"><output for="n2"></output></label>
+<label for="n3">Last night<input type="range" id="n3" min="2" max="9" step="0.5" value="3"><output for="n3"></output></label>
+<p class="note">A simple demo with made-up nights. The real alert rules will be set with a clinician.</p></div>
+<div class="phone"><b>Last 14 nights</b><div class="mini" id="mini" aria-hidden="true"></div><div class="msg" aria-live="polite"><b id="mt"></b><span id="mb"></span></div></div></div>
+</div></section>
+
+<style>
+.three{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:clamp(24px,4vw,56px);margin-top:40px}.three h3{color:var(--hot);margin-bottom:10px}.three p{color:var(--mist)}
+.wont{margin-top:52px;padding-top:32px;border-top:1px solid #3a546c;display:grid;grid-template-columns:minmax(0,1fr) minmax(0,2fr);gap:20px 56px}.wont p+p{margin-top:12px}
+@media(max-width:760px){.three,.wont{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section class="band dk"><div class="in"><h2>No daily diary to keep up</h2>
+<div class="three"><div><h3>It learns your normal</h3><p>Sleep comes from your phone, or a watch if you wear one. There is no form to fill in every day.</p></div><div><h3>It spots the change</h3><p>Rilek compares you with yourself, never with an average person.</p></div><div><h3>It tells two people</h3><p>You, and one person you picked. You decide who that is.</p></div></div>
+<div class="wont"><h3>What it won't do</h3><div><p>Rilek won't diagnose you or tell you that you're having an episode. It will say your sleep has changed. What that means is for you and your doctor.</p><p>It isn't an emergency service. If you or someone else is in danger, call your local emergency number. In Malaysia, that is 999.</p></div></div>
+</div></section>
+
+<style>
+.story{display:grid;grid-template-columns:minmax(0,3fr) minmax(0,2fr);gap:clamp(28px,5vw,80px);align-items:start}.story blockquote{margin:0;font-size:clamp(27px,4.2vw,42px);line-height:1.22;font-weight:800;letter-spacing:-.02em}.story p+p{margin-top:16px}
+@media(max-width:760px){.story{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section class="band" id="story" style="background:var(--hot)"><div class="in story">
+<blockquote>“I live with bipolar disorder. I built a mood diary for myself, and I could not keep it up.”</blockquote>
+<div><p>I'm Alif, an app developer in Ipoh, Malaysia. My first version of Rilek asked for a mood entry every day. I was its only user, and I stopped.</p><p>So I'm rebuilding it around something that needs no effort. Sleep.</p><p><b>Alif Mustaqim, founder</b></p></div>
+</div></section>
+
+<style>
+.steps{list-style:none;margin:36px 0 0;padding:0}.steps li{display:grid;grid-template-columns:9em minmax(0,1fr);gap:6px 28px;padding:20px 0;border-top:1px solid #cfc9bb}.steps b{color:var(--rust)}
+@media(max-width:560px){.steps li{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section class="band lt" id="status"><div class="in"><h2>Where Rilek is today</h2>
+<ul class="steps"><li><b>Done</b><span>A working Android prototype of the first version. Accepted to the pitch stage of Cradle Fund's CIP Spark grant.</span></li><li><b>Next</b><span>A sleep test on phones and watches, to find out if the signal is good enough. If it isn't, we stop and say so.</span></li><li><b>After that</b><span>Alerts set with a clinician, then a small closed pilot.</span></li><li><b>Not yet</b><span>There is nothing to download, and nobody outside has used it so far.</span></li></ul>
+</div></section>
+
+<section class="band dk" id="talk"><div class="in"><h2>Test it, advise it or back it</h2><p style="max-width:40em;margin:16px 0 26px;color:var(--mist)">I'd like to hear from people living with bipolar disorder, the people who care about them, clinicians and investors.</p><a class="btn" href="mailto:alif@optimistcreative.studio?subject=Rilek">Email Alif</a><p style="margin-top:20px;overflow-wrap:anywhere">alif@optimistcreative.studio<br>+60 17-575 3695</p></div></section>
+<footer style="background:var(--deep);color:var(--mist);padding:26px max(5vw,20px);font-size:14px"><div class="in">Rilek is a project by <a href="/">Optimist Creative Studio</a>, Ipoh, Malaysia. It is not a medical device and does not replace care from a doctor.</div></footer>
+
+<script>
+{const base=[7.5,8,7,7.5,8,7,7.5,7.5,8,7.5],ids=['n0','n1','n2','n3'],el=i=>document.getElementById(i);
+const draw=()=>{const v=ids.map(i=>+el(i).value);ids.forEach((i,k)=>{el(i).parentNode.querySelector('output').textContent=v[k]+' h'});
+el('mini').innerHTML=base.concat(v).map(h=>`<i class="${h<6?'h':''}" style="height:${h/9*100}%"></i>`).join('');
+let run=0;for(let k=3;k>=0&&v[k]<6;k--)run++;
+el('mt').textContent=run>=3?'Your sleep has changed':run?'Keeping an eye on it':'Looks like your normal';
+el('mb').textContent=run>=3?run+' short nights in a row. Want to let your person know?':run?'A short night or two happens. Rilek waits to see if it becomes a pattern.':'Nothing to do. Rilek stays quiet.'};
+ids.forEach(i=>el(i).addEventListener('input',draw));
+draw()}
+</script>
+</body></html>
